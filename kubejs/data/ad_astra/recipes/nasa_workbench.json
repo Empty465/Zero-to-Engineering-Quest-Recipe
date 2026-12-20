@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "#": {
+      "tag": "ad_astra:steel_plates"
+    },
+    "B": {
+      "item": "mekanism:steel_casing"
+    },
+    "C": {
+      "item": "minecraft:crafting_table"
+    },
+    "T": {
+      "item": "minecraft:redstone_torch"
+    },
+    "|": {
+      "tag": "ad_astra:iron_rods"
+    },
+    "P": {
+      "item": "mekanism:pellet_polonium"
+    }
+  },
+  "pattern": [
+    "|#|",
+    "TCT",
+    "PBP"
+  ],
+  "result": {
+    "item": "ad_astra:nasa_workbench"
+  },
+  "show_notification": true
+}

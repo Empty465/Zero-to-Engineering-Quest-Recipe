@@ -3,7 +3,7 @@
 	default_quest_shape: ""
 	filename: "zequestchaptero"
 	group: "3BA8AFE5D48A2AF9"
-	icon: "supplementaries:globe"
+	icon: "ad_astra:earth_globe"
 	id: "6D30C688CFF2A5C0"
 	order_index: 0
 	quest_links: [ ]

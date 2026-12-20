@@ -1,0 +1,114 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "zequestchapterw"
+	group: "3BA8AFE5D48A2AF9"
+	icon: "ad_astra:moon_globe"
+	id: "445285EF1223211A"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1D6DDF34FA178D24"
+				"5EDF2E9BF4443E31"
+			]
+			hide_until_deps_complete: true
+			id: "57911DE50D04B2F0"
+			tasks: [{
+				id: "63A9BFA8FAF4AC6B"
+				item: "ad_astra:nasa_workbench"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57911DE50D04B2F0"]
+			id: "75884E8E358E5EF7"
+			tasks: [
+				{
+					id: "58CC424C97492DA3"
+					item: "ad_astra_giselle_addon:module_space_breathing_unit"
+					type: "item"
+				}
+				{
+					id: "4E492E1DC215B616"
+					item: "ad_astra_giselle_addon:oxygen_can"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["57911DE50D04B2F0"]
+			id: "2A97BAD03FFADB66"
+			tasks: [
+				{
+					id: "423F6AC163D112F0"
+					item: "ad_astra:launch_pad"
+					type: "item"
+				}
+				{
+					id: "061CC1C08B7F54C3"
+					item: "ad_astra_giselle_addon:fuel_loader"
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["57911DE50D04B2F0"]
+			id: "1CAF5E85E673E0C9"
+			tasks: [{
+				id: "240AA97E0DABA067"
+				item: "ad_astra:tier_1_rocket"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1CAF5E85E673E0C9"
+				"2A97BAD03FFADB66"
+				"75884E8E358E5EF7"
+			]
+			id: "3AD2DBE9569D810E"
+			tasks: [{
+				dimension: "ad_astra:moon"
+				icon: "ad_astra:moon_globe"
+				id: "20463232ECB5CA13"
+				type: "dimension"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["75884E8E358E5EF7"]
+			id: "6509972F9E2F992F"
+			tasks: [{
+				id: "2F3C0EF38A7A32A5"
+				item: "ad_astra:ti_69"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["75884E8E358E5EF7"]
+			id: "1AF4B8ACC539A36F"
+			tasks: [{
+				id: "6908AB19B10645E4"
+				item: "ad_astra:zip_gun"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+	]
+	subtitle: ["{ze.quest.chapter.w.subtitle}"]
+	title: "{ze.quest.chapter.w}"
+}
