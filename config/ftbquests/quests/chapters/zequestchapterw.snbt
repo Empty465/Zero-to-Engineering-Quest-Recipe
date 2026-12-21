@@ -5,7 +5,7 @@
 	group: "3BA8AFE5D48A2AF9"
 	icon: "ad_astra:moon_globe"
 	id: "445285EF1223211A"
-	order_index: 3
+	order_index: 1
 	quest_links: [ ]
 	quests: [
 		{
@@ -44,20 +44,13 @@
 		{
 			dependencies: ["57911DE50D04B2F0"]
 			id: "2A97BAD03FFADB66"
-			tasks: [
-				{
-					id: "423F6AC163D112F0"
-					item: "ad_astra:launch_pad"
-					type: "item"
-				}
-				{
-					id: "061CC1C08B7F54C3"
-					item: "ad_astra_giselle_addon:fuel_loader"
-					type: "item"
-				}
-			]
+			tasks: [{
+				id: "423F6AC163D112F0"
+				item: "ad_astra:launch_pad"
+				type: "item"
+			}]
 			x: 0.5d
-			y: 0.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["57911DE50D04B2F0"]
@@ -68,7 +61,7 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: 1.5d
+			y: 0.5d
 		}
 		{
 			dependencies: [
@@ -107,6 +100,169 @@
 			}]
 			x: 1.0d
 			y: -1.5d
+		}
+		{
+			dependencies: ["3AD2DBE9569D810E"]
+			id: "5658EA8D4D43C279"
+			tasks: [{
+				id: "29470F0F71A8E08C"
+				item: "ad_astra:raw_desh"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5658EA8D4D43C279"]
+			id: "0EB7BCD3E3F78A36"
+			tasks: [{
+				id: "2297C71224D57F90"
+				item: "ad_astra:tier_2_rocket"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0EB7BCD3E3F78A36"]
+			id: "2CD8E7F50E094E54"
+			tasks: [{
+				dimension: "ad_astra:mars"
+				icon: "ad_astra:mars_globe"
+				id: "3D33D4D6AFF2AD90"
+				type: "dimension"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2CD8E7F50E094E54"]
+			id: "20F07EA7041116C7"
+			tasks: [{
+				id: "3C6F651E2B184214"
+				item: "ad_astra:raw_ostrum"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["20F07EA7041116C7"]
+			id: "7EBF853060025284"
+			tasks: [
+				{
+					id: "1235FC7A0298B52E"
+					item: "ad_astra_giselle_addon:module_space_fire_proof_unit"
+					type: "item"
+				}
+				{
+					id: "3E4AE65A6B7C8ECF"
+					item: "ad_astra_giselle_addon:netherite_oxygen_can"
+					type: "item"
+				}
+			]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["20F07EA7041116C7"]
+			id: "5F412BBA524CA495"
+			tasks: [{
+				id: "2C3B3C361C3CD742"
+				item: "ad_astra:tier_3_rocket"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"5F412BBA524CA495"
+				"7EBF853060025284"
+			]
+			id: "464EA5110EA1BF39"
+			tasks: [{
+				dimension: "ad_astra:venus"
+				icon: "ad_astra:venus_globe"
+				id: "2FF9176CFFA67564"
+				type: "dimension"
+			}]
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["464EA5110EA1BF39"]
+			id: "79005071D2A4D589"
+			tasks: [{
+				id: "2D23B93C8943304F"
+				item: "ad_astra:raw_calorite"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["79005071D2A4D589"]
+			id: "766D8D81AA9D8C52"
+			tasks: [{
+				id: "219513F61E219AC7"
+				item: "ad_astra_giselle_addon:module_acid_rain_proof_unit"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["79005071D2A4D589"]
+			id: "5A5A130E66BD8712"
+			tasks: [{
+				id: "22FF66351CCD627B"
+				item: "ad_astra:tier_4_rocket"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2A97BAD03FFADB66"]
+			id: "6446AB5EC6E57A4A"
+			tasks: [{
+				id: "0758B730196E9AEF"
+				item: "ad_astra_giselle_addon:fuel_loader"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5A5A130E66BD8712"]
+			id: "46DEE64BCD29B923"
+			tasks: [{
+				dimension: "ad_astra:glacio"
+				icon: "ad_astra:glacio_globe"
+				id: "5735C7F24591D6CE"
+				type: "dimension"
+			}]
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5658EA8D4D43C279"]
+			id: "430D584FB83D4AE6"
+			tasks: [
+				{
+					id: "45A58BF2B727830C"
+					item: "ad_astra:oxygen_distributor"
+					type: "item"
+				}
+				{
+					id: "42237E965FED7453"
+					item: "ad_astra:gravity_normalizer"
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: -0.5d
 		}
 	]
 	subtitle: ["{ze.quest.chapter.w.subtitle}"]
