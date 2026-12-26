@@ -2,10 +2,10 @@
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
 	filename: "zequestchapterw"
-	group: "3BA8AFE5D48A2AF9"
+	group: "0FDE61B1C6A90A0B"
 	icon: "ad_astra:moon_globe"
 	id: "445285EF1223211A"
-	order_index: 1
+	order_index: 3
 	quest_links: [ ]
 	quests: [
 		{
@@ -13,19 +13,35 @@
 				"1D6DDF34FA178D24"
 				"5EDF2E9BF4443E31"
 			]
+			description: ["{ze.quest.449.des}"]
 			hide_until_deps_complete: true
 			id: "57911DE50D04B2F0"
+			rewards: [{
+				id: "7991627829EA88A0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.449.subtitle}"
 			tasks: [{
 				id: "63A9BFA8FAF4AC6B"
 				item: "ad_astra:nasa_workbench"
 				type: "item"
 			}]
+			title: "{ze.quest.449.title}"
 			x: -1.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["57911DE50D04B2F0"]
+			description: ["{ze.quest.450.des}"]
+			hide_until_deps_complete: true
 			id: "75884E8E358E5EF7"
+			rewards: [{
+				id: "709630E6026A3997"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.450.subtitle}"
 			tasks: [
 				{
 					id: "58CC424C97492DA3"
@@ -38,28 +54,47 @@
 					type: "item"
 				}
 			]
+			title: "{ze.quest.450.title}"
 			x: 0.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["57911DE50D04B2F0"]
+			description: ["{ze.quest.452.des}"]
+			hide_until_deps_complete: true
 			id: "2A97BAD03FFADB66"
+			rewards: [{
+				id: "791D510821636425"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.452.subtitle}"
 			tasks: [{
 				id: "423F6AC163D112F0"
 				item: "ad_astra:launch_pad"
 				type: "item"
 			}]
+			title: "{ze.quest.452.title}"
 			x: 0.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["57911DE50D04B2F0"]
+			description: ["{ze.quest.451.des}"]
+			hide_until_deps_complete: true
 			id: "1CAF5E85E673E0C9"
+			rewards: [{
+				id: "56516DE2D5AD181B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.451.subtitle}"
 			tasks: [{
 				id: "240AA97E0DABA067"
 				item: "ad_astra:tier_1_rocket"
 				type: "item"
 			}]
+			title: "{ze.quest.451.title}"
 			x: 0.5d
 			y: 0.5d
 		}
@@ -69,86 +104,156 @@
 				"2A97BAD03FFADB66"
 				"75884E8E358E5EF7"
 			]
+			description: ["{ze.quest.456.des}"]
 			id: "3AD2DBE9569D810E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "34167B96046C61E1"
+				table_id: 6462801880492370807L
+				type: "random"
+			}]
+			subtitle: "{ze.quest.456.subtitle}"
 			tasks: [{
 				dimension: "ad_astra:moon"
 				icon: "ad_astra:moon_globe"
 				id: "20463232ECB5CA13"
+				title: "{ze.quest.task.visit.moon}"
 				type: "dimension"
 			}]
+			title: "{ze.quest.456.title}"
 			x: 2.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["75884E8E358E5EF7"]
+			description: ["{ze.quest.453.des}"]
 			id: "6509972F9E2F992F"
+			rewards: [{
+				id: "79111A623961DE93"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.453.subtitle}"
 			tasks: [{
 				id: "2F3C0EF38A7A32A5"
 				item: "ad_astra:ti_69"
 				type: "item"
 			}]
+			title: "{ze.quest.453.title}"
 			x: 0.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["75884E8E358E5EF7"]
+			description: ["{ze.quest.454.des}"]
 			id: "1AF4B8ACC539A36F"
+			rewards: [{
+				id: "561F536D11AF84A6"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.454.subtitle}"
 			tasks: [{
 				id: "6908AB19B10645E4"
 				item: "ad_astra:zip_gun"
 				type: "item"
 			}]
+			title: "{ze.quest.454.title}"
 			x: 1.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["3AD2DBE9569D810E"]
+			description: ["{ze.quest.457.des}"]
+			hide_until_deps_complete: true
 			id: "5658EA8D4D43C279"
+			rewards: [{
+				id: "1C1082FD53FBFC00"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.457.subtitle}"
 			tasks: [{
 				id: "29470F0F71A8E08C"
 				item: "ad_astra:raw_desh"
 				type: "item"
 			}]
+			title: "{ze.quest.457.title}"
 			x: 3.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["5658EA8D4D43C279"]
+			description: ["{ze.quest.459.des}"]
 			id: "0EB7BCD3E3F78A36"
+			rewards: [{
+				id: "32598919EB97F2B2"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.459.subtitle}"
 			tasks: [{
 				id: "2297C71224D57F90"
 				item: "ad_astra:tier_2_rocket"
 				type: "item"
 			}]
+			title: "{ze.quest.459.title}"
 			x: 5.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["0EB7BCD3E3F78A36"]
+			description: ["{ze.quest.460.des}"]
 			id: "2CD8E7F50E094E54"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2AD5A2E9E2A73BE6"
+				table_id: 6462801880492370807L
+				type: "random"
+			}]
+			subtitle: "{ze.quest.460.subtitle}"
 			tasks: [{
 				dimension: "ad_astra:mars"
 				icon: "ad_astra:mars_globe"
 				id: "3D33D4D6AFF2AD90"
+				title: "{ze.quest.task.visit.mars}"
 				type: "dimension"
 			}]
+			title: "{ze.quest.460.title}"
 			x: 6.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["2CD8E7F50E094E54"]
+			description: ["{ze.quest.465.des}"]
+			hide_until_deps_complete: true
 			id: "20F07EA7041116C7"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0F91C43D0A3E8CF0"
+				table_id: 2928502593784218937L
+				type: "random"
+			}]
+			subtitle: "{ze.quest.465.subtitle}"
 			tasks: [{
 				id: "3C6F651E2B184214"
 				item: "ad_astra:raw_ostrum"
 				type: "item"
 			}]
+			title: "{ze.quest.465.title}"
 			x: 8.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["20F07EA7041116C7"]
+			description: ["{ze.quest.466.des}"]
 			id: "7EBF853060025284"
+			rewards: [{
+				id: "403CF4E1B5182B9F"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.466.subtitle}"
 			tasks: [
 				{
 					id: "1235FC7A0298B52E"
@@ -161,17 +266,26 @@
 					type: "item"
 				}
 			]
+			title: "{ze.quest.466.title}"
 			x: 9.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["20F07EA7041116C7"]
+			description: ["{ze.quest.467.des}"]
 			id: "5F412BBA524CA495"
+			rewards: [{
+				id: "233A6C24C143016A"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.467.subtitle}"
 			tasks: [{
 				id: "2C3B3C361C3CD742"
 				item: "ad_astra:tier_3_rocket"
 				type: "item"
 			}]
+			title: "{ze.quest.467.title}"
 			x: 9.5d
 			y: 1.0d
 		}
@@ -180,75 +294,136 @@
 				"5F412BBA524CA495"
 				"7EBF853060025284"
 			]
+			description: ["{ze.quest.468.des}"]
 			id: "464EA5110EA1BF39"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70531D07982A3881"
+				table_id: 6462801880492370807L
+				type: "random"
+			}]
+			subtitle: "{ze.quest.468.subtitle}"
 			tasks: [{
 				dimension: "ad_astra:venus"
 				icon: "ad_astra:venus_globe"
 				id: "2FF9176CFFA67564"
+				title: "{ze.quest.task.visit.venus}"
 				type: "dimension"
 			}]
+			title: "{ze.quest.468.title}"
 			x: 11.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["464EA5110EA1BF39"]
+			description: ["{ze.quest.469.des}"]
+			hide_until_deps_complete: true
 			id: "79005071D2A4D589"
+			rewards: [{
+				id: "1FCF17C40EF3DB44"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.469.subtitle}"
 			tasks: [{
 				id: "2D23B93C8943304F"
 				item: "ad_astra:raw_calorite"
 				type: "item"
 			}]
+			title: "{ze.quest.469.title}"
 			x: 12.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["79005071D2A4D589"]
+			description: ["{ze.quest.470.des}"]
 			id: "766D8D81AA9D8C52"
+			rewards: [{
+				id: "6B4C939B12CA77FE"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.470.subtitle}"
 			tasks: [{
 				id: "219513F61E219AC7"
 				item: "ad_astra_giselle_addon:module_acid_rain_proof_unit"
 				type: "item"
 			}]
+			title: "{ze.quest.470.title}"
 			x: 12.5d
 			y: -0.5d
 		}
 		{
 			dependencies: ["79005071D2A4D589"]
+			description: ["{ze.quest.471.des}"]
 			id: "5A5A130E66BD8712"
+			rewards: [{
+				id: "3207B08659057E3F"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.471.subtitle}"
 			tasks: [{
 				id: "22FF66351CCD627B"
 				item: "ad_astra:tier_4_rocket"
 				type: "item"
 			}]
+			title: "{ze.quest.471.title}"
 			x: 14.0d
 			y: 0.5d
 		}
 		{
 			dependencies: ["2A97BAD03FFADB66"]
+			description: ["{ze.quest.455.des}"]
 			id: "6446AB5EC6E57A4A"
+			rewards: [{
+				id: "6F87CC15861EF216"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.455.subtitle}"
 			tasks: [{
 				id: "0758B730196E9AEF"
 				item: "ad_astra_giselle_addon:fuel_loader"
 				type: "item"
 			}]
+			title: "{ze.quest.455.title}"
 			x: 0.5d
 			y: 2.5d
 		}
 		{
 			dependencies: ["5A5A130E66BD8712"]
+			description: ["{ze.quest.472.des}"]
+			hide_until_deps_complete: true
 			id: "46DEE64BCD29B923"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "57D12A3DBFE2C2EE"
+				table_id: 6462801880492370807L
+				type: "choice"
+			}]
+			subtitle: "{ze.quest.472.subtitle}"
 			tasks: [{
 				dimension: "ad_astra:glacio"
 				icon: "ad_astra:glacio_globe"
 				id: "5735C7F24591D6CE"
+				title: "{ze.quest.task.visit.glacio}"
 				type: "dimension"
 			}]
+			title: "{ze.quest.472.title}"
 			x: 15.5d
 			y: 0.5d
 		}
 		{
 			dependencies: ["5658EA8D4D43C279"]
+			description: ["{ze.quest.458.des}"]
 			id: "430D584FB83D4AE6"
+			rewards: [{
+				id: "2A1A1A26441B16A0"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.458.subtitle}"
 			tasks: [
 				{
 					id: "45A58BF2B727830C"
@@ -261,8 +436,93 @@
 					type: "item"
 				}
 			]
+			title: "{ze.quest.458.title}"
 			x: 3.5d
 			y: -0.5d
+		}
+		{
+			dependencies: ["2CD8E7F50E094E54"]
+			description: [
+				"{ze.quest.461.des}"
+				"{image:entity:ad_astra:martian_raptor width:96 height:96 align:center}"
+			]
+			hide_until_deps_complete: true
+			id: "1DDA6DF66F92DE37"
+			rewards: [{
+				id: "59013F87C85F0A9C"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.461.subtitle}"
+			tasks: [{
+				entity: "ad_astra:martian_raptor"
+				icon: "kubejs:rap_ball_es"
+				id: "7462A243ECA0545E"
+				title: "{ze.quest.task.kill.rapter}"
+				type: "kill"
+				value: 1L
+			}]
+			title: "{ze.quest.461.title}"
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1DDA6DF66F92DE37"]
+			description: ["{ze.quest.462.des}"]
+			hide_until_deps_complete: true
+			id: "7BF22CB070D31A60"
+			rewards: [{
+				id: "1F957488DCE8830A"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.462.subtitle}"
+			tasks: [{
+				id: "536579739480D7DA"
+				item: "kubejs:rap_ball_es"
+				type: "item"
+			}]
+			title: "{ze.quest.462.title}"
+			x: 6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7BF22CB070D31A60"]
+			description: ["{ze.quest.463.des}"]
+			id: "371A8FF62DB29F6D"
+			rewards: [{
+				id: "6CF5DDBE04311AF2"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.463.subtitle}"
+			tasks: [{
+				id: "14A552C33CA68769"
+				item: "kubejs:rap_ball_oil"
+				type: "item"
+			}]
+			title: "{ze.quest.463.title}"
+			x: 6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["371A8FF62DB29F6D"]
+			description: ["{ze.quest.464.des}"]
+			id: "7EB9AD9F3FCC99AB"
+			rewards: [{
+				id: "356C95507D5FEF5B"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "{ze.quest.464.subtitle}"
+			tasks: [{
+				id: "609723E9C91B4A80"
+				item: "kubejs:rap_ball_dt"
+				type: "item"
+			}]
+			title: "{ze.quest.464.title}"
+			x: 6.5d
+			y: 5.5d
 		}
 	]
 	subtitle: ["{ze.quest.chapter.w.subtitle}"]

@@ -748,6 +748,8 @@
 		}
 		{
 			dependencies: ["3ECCB7C8080B0136"]
+			description: ["{ze.quest.473.des}"]
+			hide_until_deps_complete: true
 			id: "3B33153AD5353320"
 			rewards: [{
 				exclude_from_claim_all: true
@@ -755,17 +757,20 @@
 				table_id: 6462801880492370807L
 				type: "random"
 			}]
+			subtitle: "{ze.quest.473.subtitle}"
 			tasks: [
 				{
 					dimension: "minecraft:overworld"
 					icon: "ad_astra:earth_globe"
 					id: "072A4147FAB22C90"
+					title: "{ze.quest.task.visit.ow}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:earth_orbit"
 					icon: "ad_astra:earth_globe"
 					id: "56C95E18605C3887"
+					title: "{ze.quest.task.visit.ow_o}"
 					type: "dimension"
 				}
 				{
@@ -778,87 +783,102 @@
 						}
 					}
 					id: "458D26DC55CB0472"
+					title: "{ze.quest.task.visit.nether}"
 					type: "dimension"
 				}
 				{
 					dimension: "minecraft:the_end"
 					icon: "minecraft:ender_eye"
 					id: "5532804D1A98CCF4"
+					title: "{ze.quest.task.visit.end}"
 					type: "dimension"
 				}
 				{
 					dimension: "twilightforest:twilight_forest"
 					icon: "twilightforest:twilight_portal_miniature_structure"
 					id: "01AF6784E4D652CA"
+					title: "{ze.quest.task.visit.twf}"
 					type: "dimension"
 				}
 				{
 					dimension: "ae2:spatial_storage"
 					icon: "ae2:spatial_cell_component_128"
 					id: "10376CB2D2F8667E"
+					title: "{ze.quest.task.visit.aedim}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:moon"
 					icon: "ad_astra:moon_globe"
 					id: "57737509A4FE2F40"
+					title: "{ze.quest.task.visit.moon}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:moon_orbit"
 					icon: "ad_astra:moon_globe"
 					id: "0CAB2ECC9BB3AF49"
+					title: "{ze.quest.task.visit.moon_o}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:mars"
 					icon: "ad_astra:mars_globe"
 					id: "0FB315824CCD341A"
+					title: "{ze.quest.task.visit.mars}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:mars_orbit"
 					icon: "ad_astra:mars_globe"
 					id: "10A264F31F464326"
+					title: "{ze.quest.task.visit.mars_o}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:venus"
 					icon: "ad_astra:venus_globe"
 					id: "74C48375C879832B"
+					title: "{ze.quest.task.visit.venus}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:venus_orbit"
 					icon: "ad_astra:venus_globe"
 					id: "1CB655561CCBB077"
+					title: "{ze.quest.task.visit.venus_o}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:mercury"
 					icon: "ad_astra:mercury_globe"
 					id: "6AC7C855BCBA687B"
+					title: "{ze.quest.task.visit.mercury}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:mercury_orbit"
 					icon: "ad_astra:mercury_globe"
 					id: "4F047ACE2CFC9958"
+					title: "{ze.quest.task.visit.mercury_o}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:glacio"
 					icon: "ad_astra:glacio_globe"
 					id: "66A69BF334D1E59F"
+					title: "{ze.quest.task.visit.glacio}"
 					type: "dimension"
 				}
 				{
 					dimension: "ad_astra:glacio_orbit"
 					icon: "ad_astra:glacio_globe"
 					id: "5AA8C1D1606B895E"
+					title: "{ze.quest.task.visit.glacio_o}"
 					type: "dimension"
 				}
 			]
+			title: "{ze.quest.473.title}"
 			x: 2.0d
 			y: 2.5d
 		}
