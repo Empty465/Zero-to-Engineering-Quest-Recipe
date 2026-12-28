@@ -1,0 +1,53 @@
+
+["Sampling multiple"]
+	#Range: 0.0 ~ 1.0
+	multiple = 0.5
+
+["Culling Map update delay"]
+	#Range: 0 ~ 10
+	"delay frame" = 1
+
+["Cull entity"]
+	enabled = false
+
+["Cull block entity"]
+	enabled = false
+
+["Cull chunk"]
+	enabled = true
+
+["Async chunk rebuild"]
+	enabled = true
+
+["Auto disable async rebuild"]
+	enabled = true
+
+["Frame generation (OpenGL 4"]
+
+	["Frame generation (OpenGL 4"."3 compute shader)"]
+		enabled = true
+		show_fps_counter = false
+
+	["Frame generation (OpenGL 4"."BC7 texture compression (BC7 has no alpha)"]
+		enabled = false
+
+	["Frame generation (OpenGL 4"."GPU chunk builder (OpenGL 4"]
+
+		["Frame generation (OpenGL 4"."GPU chunk builder (OpenGL 4"."3 compute shader)"]
+			enabled = false
+
+		["Frame generation (OpenGL 4"."GPU chunk builder (OpenGL 4"."Hand render (legacy)"]
+			separate_hand_hud = false
+
+		#Entity skip CULLING
+		["Frame generation (OpenGL 4"."GPU chunk builder (OpenGL 4"."Entity ResourceLocation"]
+			#Entity that skip CULLING, example: 
+			#["minecraft:creeper", "minecraft:zombie"]
+			list = ["create:stationary_contraption"]
+
+		#Block Entity skip CULLING
+		["Frame generation (OpenGL 4"."GPU chunk builder (OpenGL 4"."Block Entity ResourceLocation"]
+			#Block Entity that skip CULLING, example: 
+			#["minecraft:chest", "minecraft:mob_spawner"]
+			list = ["minecraft:beacon"]
+

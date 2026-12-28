@@ -1,0 +1,39 @@
+{
+  "maxVirtualAmmo": 100,
+  "chargePerAmmo": 1,
+  "defaultMaleSkin": "defaultwide",
+  "defaultFemaleSkin": "defaultslim",
+  "allowGuns": [
+    "tacz:scar_h",
+    "tacz:scar_l",
+    "tacz:cz75",
+    "tacz:m1911",
+    "tacz:qbz_191",
+    "tacz:deagle_golden",
+    "tacz:sks_tactical",
+    "tacz:g36k",
+    "tacz:aug",
+    "tacz:hk416d",
+    "tacz:type_81",
+    "tacz:fn_fal",
+    "tacz:m4a1",
+    "tacz:glock_17",
+    "tacz:p320",
+    "tacz:mk14",
+    "tacz:b93r",
+    "tacz:ak47",
+    "tacz:spr15hb",
+    "tacz:timeless50",
+    "tacz:deagle",
+    "tacz:hk_g3",
+    "tacz:m16a4",
+    "tacz:qbz_95",
+    "tacz:m16a1"
+  ],
+  "allowMelees": [
+    "#minecraft:swords",
+    "#forge:tools/swords",
+    "#forge:tools/axes",
+    "#minecraft:axes"
+  ]
+}

@@ -1,0 +1,35 @@
+
+[muzzle_flash]
+	enabled = true
+	#Range: 1 ~ 15
+	muzzleLightLevel = 15
+	#Range: 1 ~ 15
+	silencedLightLevel = 10
+	#Range: 1 ~ 100
+	flashDurationTicks = 6
+
+[bullet_lighting]
+	enabled = true
+	#Range: 1 ~ 15
+	bulletLightLevel = 15
+	#Range: 1 ~ 20
+	bulletTickInterval = 1
+
+[internal]
+	#Range: 16 ~ 4096
+	silenceCacheSize = 256
+
+[custom_preset]
+	muzzleFlashEnabled = true
+	#Range: 1 ~ 15
+	muzzleLightLevel = 15
+	#Range: 1 ~ 15
+	silencedLightLevel = 7
+	#Range: 1 ~ 100
+	flashDurationTicks = 3
+	bulletLightingEnabled = true
+	#Range: 1 ~ 15
+	bulletLightLevel = 12
+	#Range: 1 ~ 20
+	bulletTickInterval = 2
+

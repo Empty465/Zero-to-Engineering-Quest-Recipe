@@ -1,0 +1,247 @@
+
+#Enhanced Lock-On Mod Client Configuration
+[general]
+
+	#Advanced Targeting Settings
+	[general.targeting]
+		#Maximum distance to lock onto entities
+		#Range: 5.0 ~ 100.0
+		maxLockOnDistance = 32.0
+		#Radius around player to search for entities
+		#Range: 2.0 ~ 50.0
+		searchRadius = 10.0
+		#Targeting mode: CLOSEST, MOST_DAMAGED, CROSSHAIR_CENTERED, THREAT_LEVEL
+		#Allowed Values: CLOSEST, MOST_DAMAGED, CROSSHAIR_CENTERED, THREAT_LEVEL
+		targetingMode = "CROSSHAIR_CENTERED"
+		#Require line of sight to target entities
+		requireLineOfSight = true
+		#Allow targeting through glass blocks
+		penetrateGlass = true
+		#Maximum angle from crosshair to consider entities (degrees)
+		#Range: 10.0 ~ 180.0
+		targetingAngle = 45.0
+		#Use intelligent targeting that considers multiple factors
+		smartTargeting = true
+		#Weight for health in smart targeting (lower health = higher priority)
+		#Range: 0.0 ~ 1.0
+		healthPriorityWeight = 0.3
+		#Weight for distance in smart targeting (closer = higher priority)
+		#Range: 0.0 ~ 1.0
+		distancePriorityWeight = 0.4
+		#Weight for crosshair angle in smart targeting
+		#Range: 0.0 ~ 1.0
+		anglePriorityWeight = 0.3
+
+	#Enhanced Camera Settings
+	[general.camera]
+		#Base camera rotation speed
+		#Range: 0.01 ~ 2.0
+		rotationSpeed = 0.25
+		#Minimum rotation speed
+		#Range: 0.01 ~ 1.0
+		minRotationSpeed = 0.1
+		#Maximum rotation speed
+		#Range: 0.1 ~ 3.0
+		maxRotationSpeed = 1.0
+		#How much distance affects rotation speed
+		#Range: 0.0 ~ 1.0
+		distanceWeight = 0.5
+		#Enable smooth camera interpolation
+		enableSmoothCamera = true
+		#Camera smoothing strength (higher = smoother)
+		#Range: 0.1 ~ 0.95
+		smoothingFactor = 0.7
+		#Predict target movement for better tracking
+		predictiveTargeting = true
+		#Strength of movement prediction
+		#Range: 0.0 ~ 2.0
+		predictionStrength = 0.5
+		#Automatically break lock when target is obstructed
+		autoBreakOnObstruction = false
+		#Vertical offset for camera targeting (0 = center, 1 = head)
+		#Range: 0.0 ~ 1.0
+		cameraOffset = 0.5
+
+	#Enhanced Visual Settings
+	[general.visual]
+		#Type of lock-on indicator: CIRCLE, CROSSHAIR, DIAMOND, SQUARE, CUSTOM
+		#Allowed Values: CIRCLE, CROSSHAIR, DIAMOND, SQUARE, CUSTOM
+		indicatorType = "CIRCLE"
+		#Which custom indicator variant to use (0-2)
+		#Range: 0 ~ 2
+		customIndicatorVariant = 0
+		#Name of the custom indicator to use when indicatorType is CUSTOM
+		customIndicatorName = "default"
+		#Enable cycling through custom indicators with keybind
+		enableCustomIndicatorCycling = true
+		#Size of the lock-on indicator
+		#Range: 0.1 ~ 3.0
+		indicatorSize = 0.5
+		#Speed of the pulse animation
+		#Range: 0.1 ~ 10.0
+		pulseSpeed = 1.5
+		#Size variation in pulse
+		#Range: 0.0 ~ 1.0
+		pulseAmplitude = 0.15
+		#Enable pulsing animation
+		enablePulse = true
+		#Enable glow effect around indicator
+		enableGlow = true
+		#Intensity of the glow effect
+		#Range: 0.0 ~ 2.0
+		glowIntensity = 0.5
+		#Show distance to target
+		showDistance = true
+		#Show target health bar
+		showHealthBar = true
+		#Show target name/type
+		showTargetName = true
+		#Unit for distance display: BLOCKS, METERS
+		#Allowed Values: BLOCKS, METERS
+		distanceUnit = "BLOCKS"
+
+	#Enhanced Color Settings
+	[general.colors]
+		#Change indicator color based on target health (red=low, green=high)
+		dynamicColorBasedOnHealth = false
+		#Change indicator color based on distance (blue=close, red=far)
+		dynamicColorBasedOnDistance = false
+
+		#Primary Indicator Color
+		[general.colors.indicatorColor]
+			#Range: 0 ~ 255
+			red = 255
+			#Range: 0 ~ 255
+			green = 50
+			#Range: 0 ~ 255
+			blue = 50
+			#Range: 0 ~ 255
+			alpha = 180
+
+		#Outline Color
+		[general.colors.outlineColor]
+			#Range: 0 ~ 255
+			red = 255
+			#Range: 0 ~ 255
+			green = 255
+			#Range: 0 ~ 255
+			blue = 255
+			#Range: 0 ~ 255
+			alpha = 220
+
+		#Text Color
+		[general.colors.textColor]
+			#Range: 0 ~ 255
+			red = 255
+			#Range: 0 ~ 255
+			green = 255
+			#Range: 0 ~ 255
+			blue = 255
+			#Range: 0 ~ 255
+			alpha = 255
+
+	#Advanced Target Filter Settings
+	[general.filters]
+		targetPlayers = true
+		targetHostileMobs = true
+		targetPassiveMobs = true
+		targetNeutralMobs = true
+		targetBosses = true
+		targetUndead = true
+		targetAnimals = true
+		targetVillagers = false
+		targetTameable = false
+		targetOwned = false
+		#Minimum target health to consider
+		#Range: 0.0 ~ 1000.0
+		minTargetHealth = 0.0
+		#Maximum target health to consider (0 = no limit)
+		#Range: 0.0 ~ 1000.0
+		maxTargetHealth = 0.0
+		#List of entity IDs to never target
+		entityBlacklist = ["minecraft:villager", "minecraft:cat"]
+		#List of entity IDs to exclusively target (when whitelist is enabled)
+		entityWhitelist = []
+		#Use whitelist instead of blacklist
+		useWhitelist = false
+
+	#Audio Settings
+	[general.audio]
+		enableSounds = true
+		#Range: 0.0 ~ 2.0
+		soundVolume = 1.0
+		lockOnSound = true
+		targetSwitchSound = true
+		targetLostSound = true
+
+	#Keybinding Behavior Settings
+	[general.keybinds]
+		#Require holding key to maintain lock
+		holdToMaintainLock = false
+		#Toggle lock-on instead of hold
+		toggleMode = true
+		#Allow cycling through multiple targets
+		cycleThroughTargets = true
+		#Reverse direction when cycling targets
+		reverseScrollCycling = false
+
+	#Performance Settings
+	[general.performance]
+		#How often to update targeting (ticks, lower = more responsive)
+		#Range: 1 ~ 20
+		updateFrequency = 1
+		#Maximum number of entities to consider when targeting
+		#Range: 10 ~ 200
+		maxTargetsToSearch = 50
+		#Disable lock-on in creative mode
+		disableInCreative = false
+		#Disable lock-on in spectator mode
+		disableInSpectator = true
+		#How often to update targeting in ticks
+		#Range: 1 ~ 20
+		targetingUpdateInterval = 3
+		#How often to update camera rotation in ticks
+		#Range: 1 ~ 10
+		cameraUpdateInterval = 1
+		#How long to cache validation results in milliseconds
+		#Range: 50 ~ 1000
+		cacheValidationDuration = 100
+		#Enable performance optimizations
+		enablePerformanceMode = false
+		#Enable target movement prediction
+		enableTargetPrediction = true
+		#Enable adaptive smoothing
+		enableAdaptiveSmoothing = true
+		#Threshold for micro-movements
+		#Range: 0.1 ~ 5.0
+		microMovementThreshold = 1.0
+		#Factor for smoothing target position
+		#Range: 0.0 ~ 0.95
+		positionSmoothingFactor = 0.7
+
+	#Third Person Compatibility Settings
+	[general.thirdPersonCompat]
+		#Enable enhanced features when third-person mods are detected
+		enableThirdPersonEnhancements = true
+		#Multiplier for targeting range in third person mode
+		#Range: 0.5 ~ 3.0
+		thirdPersonRangeMultiplier = 1.2
+		#Multiplier for targeting angle in third person mode
+		#Range: 0.5 ~ 2.0
+		thirdPersonAngleMultiplier = 1.3
+		#Additional smoothing factor for third person camera
+		#Range: 0.5 ~ 2.0
+		thirdPersonSmoothingFactor = 1.15
+		#Rotation speed multiplier for third person mode
+		#Range: 0.1 ~ 2.0
+		thirdPersonRotationSpeedMultiplier = 0.85
+		#Indicator size multiplier for third person mode
+		#Range: 0.5 ~ 2.0
+		thirdPersonIndicatorSizeMultiplier = 1.0
+		#Adjust targeting calculations for third person camera offset
+		adjustForCameraOffset = true
+		#Use enhanced smoothing algorithms in third person
+		enhancedThirdPersonSmoothing = true
+		#Automatically detect and adjust for third person perspective
+		autoDetectThirdPerson = true
+

@@ -1,0 +1,27 @@
+{
+  "maxVirtualAmmo": 100,
+  "chargePerAmmo": 1,
+  "defaultMaleSkin": "defaultwide",
+  "defaultFemaleSkin": "defaultslim",
+  "allowGuns": [
+    "tacz:glock_17",
+    "tacz:hk_mp5a5",
+    "tacz:p320",
+    "tacz:cz75",
+    "tacz:b93r",
+    "tacz:uzi",
+    "tacz:m1911",
+    "tacz:timeless50",
+    "tacz:deagle",
+    "tacz:deagle_golden",
+    "tacz:p90",
+    "tacz:ump45",
+    "tacz:vector45"
+  ],
+  "allowMelees": [
+    "#minecraft:swords",
+    "#forge:tools/swords",
+    "#forge:tools/axes",
+    "#minecraft:axes"
+  ]
+}

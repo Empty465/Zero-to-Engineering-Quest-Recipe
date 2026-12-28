@@ -1,0 +1,24 @@
+#Level of city check (doesn't have any for now).
+#Range: 0 ~ 3
+CheckLevel = 0
+#Min. Distance from city for structures to spawn.
+MinDistanceFromCity = 0.21
+#Just checks near chunks too.
+multipleCityCheck = true
+#Checks if chunk has city with chunkInfo.isCity().
+defaultCheckCity = true
+#Checks if CitySphere.intersectsWithCitySphere() #CitySphere = CitySphere.getCitySphere(new ChunkCoord(dimensionInfo.getType(), pos.getMiddleBlockX(), pos.getMiddleBlockZ()), dimensionInfo);
+citySphereCheck = true
+#Checks if CitySphere.isEnabled() #CitySphere = CitySphere.getCitySphere(new ChunkCoord(dimensionInfo.getType(), pos.getMiddleBlockX(), pos.getMiddleBlockZ()), dimensionInfo);
+citySphereStateCheck = true
+#Checks if CitySphere.intersectsWithCitySphere() #CitySphere = CitySphere.getCitySphere(new ChunkCoord(dimensionInfo.getType(), pos.x, pos.z), dimensionInfo);
+citySphereCheck1 = true
+#Checks if CitySphere.intersectsWithCitySphere() #CitySphere = CitySphere.getCitySphere(new ChunkCoord(dimensionInfo.getType(), pos.getMinBlockX(), pos.getMinBlockZ()), dimensionInfo);
+citySphereCheck2 = true
+#Checks if CitySphere.intersectsWithCitySphere() #CitySphere = CitySphere.getCitySphere(new ChunkCoord(dimensionInfo.getType(), pos.getMaxBlockX(), pos.getMaxBlockZ()), dimensionInfo);
+citySphereCheck3 = true
+#Checks if chunk has sphere.
+citySphereCheck4 = true
+#Checks if sphere in chunk is enabled.
+citySphereCheck5 = true
+

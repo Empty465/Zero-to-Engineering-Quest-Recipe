@@ -1501,6 +1501,56 @@
 			x: -9.0d
 			y: 0.5d
 		}
+		{
+			can_repeat: true
+			dependencies: ["36EE679CDA4AE24C"]
+			description: ["{ze.sell.sqg.des}"]
+			hide_dependency_lines: true
+			id: "779B76ADF0E29D17"
+			rewards: [{
+				count: 1000
+				id: "7C140B767F416956"
+				item: "kubejs:money"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "{ze.sell}"
+			tasks: [
+				{
+					id: "273298843A2BD34F"
+					item: "roberts_collection:seong_gi_hun"
+					type: "item"
+				}
+				{
+					id: "7D1D6A15D6E17451"
+					item: "roberts_collection:kang_sae_byeok"
+					type: "item"
+				}
+				{
+					id: "1B840B7C884916D7"
+					item: "roberts_collection:front_man"
+					type: "item"
+				}
+				{
+					id: "3AF3E617D70333B3"
+					item: "roberts_collection:square_guard"
+					type: "item"
+				}
+				{
+					id: "6D7AB471C0C9264A"
+					item: "roberts_collection:triangle_guard"
+					type: "item"
+				}
+				{
+					id: "4FF6AB3A1B3CE704"
+					item: "roberts_collection:circle_guard"
+					type: "item"
+				}
+			]
+			title: "{ze.sell.sqg}"
+			x: 6.5d
+			y: 4.5d
+		}
 	]
 	subtitle: ["{ze.quest.chapter.r.subtitle}"]
 	title: "{ze.quest.chapter.r}"

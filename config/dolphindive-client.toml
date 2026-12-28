@@ -1,0 +1,22 @@
+
+["Dolphin Dive Settings"]
+	#How fast you launch forward when diving (default: 0.9)
+	#Higher = faster dive, Lower = slower dive
+	#Range: 0.1 ~ 3.0
+	diveForwardSpeed = 0.9
+	#How quickly you slow down while sliding (default: 0.88)
+	#Higher = slide longer (0.95), Lower = stop faster (0.80)
+	#Range: 0.5 ~ 0.99
+	slideFriction = 0.88
+	#Cooldown between dives in ticks (default: 20 = 1 second)
+	#20 ticks = 1 second. Lower = dive more often
+	#Range: 0 ~ 100
+	diveCooldown = 20
+	#Minimum slide duration before stopping (default: 15 ticks)
+	#Prevents dive from ending too early
+	#Range: 5 ~ 60
+	minSlideDuration = 15
+	#Automatically stand up when pressing jump/space (default: true)
+	#If false, you'll need to manually press the dive key again to stand
+	autoStandOnJump = true
+

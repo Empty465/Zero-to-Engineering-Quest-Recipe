@@ -1,0 +1,10 @@
+minecraft:hotbar=0.0,0.0,1.0,1.0,0.0
+minecraft:food_level=0.0,0.0,1.0,1.0,0.0
+tacz:tac_gun_hud_overlay=-40.666666666666686,-4.333333333333343,1.0,1.0,0.0
+mekanism:radiation_overlay=0.0,0.0,1.0,1.0,0.0
+tacz:tac_interact_key_overlay=0.0,0.0,1.0,1.0,0.0
+mekanism:energy_level=0.0,0.0,1.0,1.0,0.0
+minecraft:helmet=0.0,0.0,1.0,1.0,0.0
+mekanism:status_overlay=0.0,0.0,1.0,1.0,0.0
+tacz:tac_heat_bar=0.0,0.0,1.0,1.0,0.0
+mekanism:hud=0.0,0.0,1.0,1.0,0.0

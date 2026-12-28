@@ -1,0 +1,8 @@
+
+[animation]
+	#Playback speed multiplier for the full orbital strike animation sequence (charge -> release).
+	#Applies to both no-shader and shaderpack rendering paths. Range 1.0 ~ 10.0, default 1.0.
+	#轨道炮完整动画（蓄力->释放）播放倍率，1.0 ~ 10.0，默认 1.0；对光影开/关两种环境同步生效。
+	#Range: 1.0 ~ 10.0
+	strike_playback_speed = 1.0
+

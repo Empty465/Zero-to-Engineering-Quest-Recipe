@@ -1,0 +1,27 @@
+#Global fallback: items accepted as bets when no per-machine bet item is configured. Max 9 entries.
+valid_gambling_items = ["kubejs:money"]
+#Probability of a 2-in-a-row win (e.g. 0.15 = 15%). Range: 0.0 – 1.0
+double_win_chance = 0.1
+#Probability of a 3-in-a-row win (e.g. 0.05 = 5%). Range: 0.0 – 1.0
+triple_win_chance = 0.06
+#When true: triple match pays out 2 items, double match pays out 1 item.
+#When false: all wins pay out exactly 1 item regardless of match type.
+double_triple_payout = true
+#Show the prize pool side-panel next to the player-owned slot machine GUI.
+show_prize_panel = true
+#Item required as a bet on the server slot machine (e.g. 'minecraft:emerald').
+server_bet_item = "kubejs:money"
+#Prizes for the server slot machine.
+#Format: 'namespace:item|amount|chance'
+#  amount – number of items awarded on a win (1–32; max 32 so a double payout returns 64, filling one full stack)
+#  chance – win weight 0–100, decimals supported (e.g. 0.25, 2.50)
+#Example: ["minecraft:diamond|16|10", "minecraft:emerald|8|0.25"]
+#Legacy 2-part format 'namespace:item|chance' is also accepted and defaults amount to 1.
+server_prizes = ["roberts_collection:collection_box_1|1|19", "roberts_collection:collection_box_2|1|19", "roberts_collection:collection_box_3|1|19", "roberts_collection:collection_box_4|1|19", "roberts_collection:collection_box_5|1|19", "kubejs:money|10|5"]
+#Server slot machine: probability of a 3-in-a-row win. Range: 0.0 – 1.0
+server_triple_win_chance = 0.1
+#Server slot machine: probability of a 2-in-a-row win. Range: 0.0 – 1.0
+server_double_win_chance = 0.2
+#Show the prize pool side-panel next to the server slot machine GUI.
+server_show_prize_panel = true
+

@@ -1,0 +1,35 @@
+
+#config.integrations.comment
+[integration]
+
+	[integration.effwakes]
+		#config.oarsplash.comment
+		oarSplash = true
+
+	[integration.effsqr]
+		#config.effbubblebreath.comment
+		useEffectiveBubbleBreath = true
+		#config.effbubblechest.comment
+		replaceEffectualChestBubble = true
+		#config.effbubblepots.comment
+		replaceEffectualPots = true
+		#config.breathsteam.comment
+		breathSteam = false
+
+	[integration.effrain]
+		#config.replaceripple.comment
+		replaceRipple = true
+
+#config.tweaks.comment
+[tweaks]
+
+	[tweaks.wakes]
+		#config.glowwakes.comment
+		glowingWakes = true
+		#config.glowclouds.comment
+		glowSplashPlane = true
+
+	[tweaks.effectual]
+		#config.glowdrip.comment
+		effectualGlowDrip = true
+
