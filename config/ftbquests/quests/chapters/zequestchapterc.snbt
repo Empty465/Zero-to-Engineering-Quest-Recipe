@@ -38,6 +38,12 @@
 					type: "item"
 				}
 				{
+					count: 16
+					id: "04BF2C34280C3EB4"
+					item: "ae2:quartz_block"
+					type: "item"
+				}
+				{
 					id: "061B8C139811DDD2"
 					type: "xp"
 					xp: 100

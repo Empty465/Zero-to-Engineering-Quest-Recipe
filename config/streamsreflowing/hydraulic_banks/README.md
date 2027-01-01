@@ -111,6 +111,23 @@ whose blocks are all `minecraft:air` is scenery-only: it paints nothing and the 
 bands exactly as if it were not there. Under the water a piece is set on the bed, waterlogged where it can
 hold water.
 
+A third scenery-only property is `scour`: how far the water strips the bed, 0 to 1 (1 in a plunge pool, high in
+rapids). A feature definition can also state `"heaviness": "heavy"` (likelier where the bed is stripped) or
+`"light"` (washed out there).
+
+## Waterfall spray
+
+`spray` says what the ground beside a waterfall's foot turns to:
+
+`"spray": { "amount": 1, "reach": 1, "min_fall": 4, "rock": "minecraft:mossy_cobblestone",
+"bed": "minecraft:mossy_cobblestone", "soil": "minecraft:moss_block", "cover": "minecraft:moss_carpet",
+"cover_chance": 18 }`
+
+`amount` 0 to 1 (0 = no spray), `reach` 0 to 2 (1 = the usual distance), `min_fall` the lowest fall with
+spray, `rock` / `bed` / `soil` the blocks for stone, stone under the water, and earth, `cover` a plant laid on
+`cover_chance` percent of it. Each takes one block or a weighted list. A style without `spray` gets the values
+above, less in dry biomes and none in freezing ones while `follows_climate` is on.
+
 ## Heaviness
 
 Heavy pieces stay where the water is fast, light ones settle where it is slow. Every sediment block is
@@ -137,7 +154,9 @@ really drops them, read from the same shaping that dug the channel:
   shallow gravel riffles at the crossings between bends; a straight reach alternates the two every six
   widths or so.
 - Junctions: a scour hole where the flows meet, a bar just downstream on the smaller stream's side.
-- Falls: the plunge pool is scoured to the subsurface; coarse pieces drop at its exit a little downstream.
+- Falls: the plunge pool keeps the style's heavy blocks with a little bare subsurface between; coarse pieces
+  drop at its exit a little downstream. Rapids and the hole where streams meet are stripped the same way, less
+  strongly (the `scouredBeds` setting).
 - Mid-channel bars where a flat, wide reach builds its bed up to the water; coarse right at a mouth.
 - Steep headwaters: mostly bare, small pools, almost no fines.
 - Slow lowland reaches: at most a thin strip of the finest class just over the bank.

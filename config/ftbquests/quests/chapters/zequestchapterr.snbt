@@ -1416,7 +1416,7 @@
 				type: "item"
 			}]
 			title: "{ze.buy.mbox}"
-			x: -2.0d
+			x: -2.5d
 			y: -3.0d
 		}
 		{
@@ -1440,7 +1440,7 @@
 				type: "item"
 			}]
 			title: "{ze.buy.normal_quartz}"
-			x: -1.0d
+			x: -0.5d
 			y: -3.0d
 		}
 		{
@@ -1464,7 +1464,7 @@
 				type: "item"
 			}]
 			title: "{ze.buy.good_quartz}"
-			x: 0.0d
+			x: 0.5d
 			y: -3.0d
 		}
 		{
@@ -1550,6 +1550,30 @@
 			title: "{ze.sell.sqg}"
 			x: 6.5d
 			y: 4.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["38D836D5D0E6B9BD"]
+			hide_until_deps_complete: true
+			icon: "ae2:certus_quartz_crystal"
+			id: "0EB85980398B9885"
+			rewards: [{
+				count: 16
+				id: "228F89BDD17524C4"
+				item: "ae2:certus_quartz_crystal"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "{ze.buy}"
+			tasks: [{
+				count: 50L
+				id: "3A3BEC55A3DCC440"
+				item: "kubejs:money"
+				type: "item"
+			}]
+			title: "{ze.buy.ae_quartz}"
+			x: -1.5d
+			y: -3.0d
 		}
 	]
 	subtitle: ["{ze.quest.chapter.r.subtitle}"]

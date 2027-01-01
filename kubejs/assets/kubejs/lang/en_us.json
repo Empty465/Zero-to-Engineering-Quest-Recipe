@@ -1746,6 +1746,7 @@
     "ze.buy.normal_quartz.des":  "(Translated by PDA) This is Flawed Budding Certus Quartz.\n\nIts purity decreases each time the quartz grows.\n\nYou must use a tool with Silk Touch to collect this block without lowering its purity.",
     "ze.buy.good_quartz":  "Flawless Budding Certus Quartz",
     "ze.buy.good_quartz.des":  "(Translated by PDA) This is Flawless Budding Certus Quartz.\n\nIts purity never decreases, no matter how much quartz it grows.\n\nHowever, collecting it with a Silk Touch tool will still lower its purity. Instead, you can retrieve it intact using methods such as a Create Contraption or a Mekanism Cardboard Box.",
+    "ze.buy.ae_quartz":  "Certus Quartz Crystal",
     "ze.buy.blueprint_arc_furnace_electrode":  "Engineer\u0027s Blueprint (Arc Furnace Electrode)",
     "ze.buy.":  "",
     "ze.buy.slotM":  "Slot Machine",

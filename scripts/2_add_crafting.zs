@@ -30,6 +30,8 @@ craftingTable.addShapeless("sap_warped", <item:minecraft:warped_fungus>, [<item:
 craftingTable.addShapeless("sap_mushgloom", <item:twilightforest:mushgloom>, [<item:dttwilightforest:mushgloom_seed>]);
 craftingTable.addShapeless("sap_glow", <item:quark:glow_shroom>, [<item:dtquark:glow_shroom_seed>]);
 
+craftingTable.addShapeless("iw_bark_ch_f_bark", <item:farmersdelight:tree_bark>, [<tag:items:immersive_weathering:bark>]);
+
 
 craftingTable.addShaped("mekanism_casing", <item:mekanism:steel_casing>, [[<tag:items:forge:ingots/electrum>, <item:immersiveengineering:component_electronic_adv>, <tag:items:forge:ingots/electrum>],[<item:immersiveengineering:ingot_hop_graphite>, <tag:items:forge:storage_blocks/steel>, <item:immersiveengineering:ingot_hop_graphite>],[<item:createbigcannons:nethersteel_ingot>, <item:create:precision_mechanism>, <item:createbigcannons:nethersteel_ingot>]]);
 
